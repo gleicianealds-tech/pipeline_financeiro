@@ -1,0 +1,39 @@
+2026-12-09 19:00:06,623 - INFO - Iniciando pipeline financeiro
+2026-12-09 19:00:06,624 - INFO - Iniciando extração
+2026-12-09 19:00:06,660 - INFO - Extração concluída
+2026-12-09 19:00:06,660 - INFO - Iniciando transformação
+2026-12-09 19:00:06,688 - INFO - Transformação concluída
+2026-12-09 19:00:06,688 - INFO - Iniciando carga
+2026-12-09 19:00:06,737 - INFO - Carga concluída
+2026-12-09 19:00:06,737 - INFO - Pipeline finalizado com sucesso
+2026-12-09 19:43:23,982 - INFO - Iniciando pipeline financeiro
+2026-12-09 19:43:23,982 - INFO - Iniciando extração
+2026-12-09 19:43:24,010 - INFO - Extração concluída
+2026-12-09 19:43:24,010 - INFO - Iniciando transformação
+2026-12-09 19:43:24,030 - INFO - Transformação concluída
+2026-12-09 19:43:24,030 - INFO - Iniciando carga
+2026-12-09 19:43:24,079 - INFO - Carga concluída
+2026-12-09 19:43:24,079 - INFO - Pipeline finalizado com sucesso
+2026-12-09 19:53:16,495 - INFO - Iniciando pipeline financeiro
+2026-12-09 19:53:17,067 - INFO - Iniciando extração
+2026-12-09 19:53:17,090 - INFO - Extração concluída
+2026-12-09 19:53:17,091 - INFO - Iniciando transformação
+2026-12-09 19:53:17,108 - INFO - Transformação concluída
+2026-12-09 19:53:17,108 - INFO - Iniciando carga
+2026-12-09 19:53:17,168 - INFO - Carga concluída
+2026-12-09 19:53:17,168 - INFO - Pipeline finalizado com sucesso
+2026-12-09 20:04:31,267 - INFO - Iniciando pipeline financeiro
+2026-12-09 20:04:31,289 - INFO - Extrair: OK - 0.021s
+2026-12-09 20:04:31,303 - INFO - Transformar: OK - 0.014s
+2026-12-09 20:04:31,336 - INFO - Carregar: OK - 0.032s
+2026-12-09 20:04:31,336 - INFO - Pipeline finalizado com sucesso
+2026-12-09 20:18:04,883 - INFO - Iniciando pipeline financeiro
+2026-12-09 20:18:04,891 - INFO - Extrair: OK - 0.007s
+2026-12-09 20:18:04,895 - INFO - Transformar: OK - 0.004s
+2026-12-09 20:18:04,957 - INFO - Carregar: OK - 0.028s
+2026-12-09 20:18:04,958 - INFO - Pipeline finalizado com sucesso
+2026-12-09 20:56:42,712 - INFO - Iniciando pipeline financeiro
+2026-12-09 20:56:42,729 - INFO - Extrair: OK - 0.016s
+2026-12-09 20:56:42,742 - INFO - Transformar: OK - 0.013s
+2026-12-09 20:56:42,807 - INFO - Carregar: OK - 0.032s
+2026-12-09 20:56:42,807 - INFO - Pipeline finalizado com sucesso
