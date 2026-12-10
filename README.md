@@ -31,6 +31,7 @@ pipeline_financeiro/
 ├── analisar_dados.py
 ├── requirements.txt
 └── README.md
+```
 
 ## Funcionalidades
 
