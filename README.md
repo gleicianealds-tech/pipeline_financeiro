@@ -8,22 +8,17 @@ O projeto simula um processo de tratamento de dados financeiros, aplicando boas 
 
 ## Tecnologias utilizadas
 
-Python
-
-Pandas
-
-CSV
-
-Programação Orientada a Objetos
-
-Decorators
-
-Logging
-
-Git e GitHub
+- Python
+- Pandas
+- CSV
+- Programação Orientada a Objetos
+- Decorators
+- Logging
+- Git e GitHub
 
 ## Estrutura do projeto
 
+```text
 pipeline_financeiro/
 ├── dados/
 ├── logs/
@@ -39,17 +34,12 @@ pipeline_financeiro/
 
 ## Funcionalidades
 
-Geração de dados financeiros simulados.
-
-Extração de dados.
-
-Transformação e tratamento com Pandas.
-
-Carga dos dados processados.
-
-Registro de execução por meio de logs.
-
-Organização modular das etapas do pipeline.
+- Geração de dados financeiros simulados.
+- Extração de dados.
+- Transformação e tratamento com Pandas.
+- Carga dos dados processados.
+- Registro de execução por meio de logs.
+- Organização modular das etapas do pipeline.
 
 ## Objetivo
 
