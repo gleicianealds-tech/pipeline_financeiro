@@ -1,5 +1,4 @@
-Pipeline Financeiro – Engenharia de Dados
-
+# Pipeline Financeiro – Engenharia de Dados
 Sobre o projeto
 
 Este projeto consiste no desenvolvimento de um pipeline de dados financeiros utilizando Python, com o objetivo de automatizar as etapas de extração, transformação e carga (ETL).
